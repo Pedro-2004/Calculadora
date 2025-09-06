@@ -1,0 +1,126 @@
+*{
+  /* margin: determina o espaço externio entre o elemento e outro elemento
+     padding: e a distancia entre o elemento e a borda  */
+
+  margin: 0;
+  padding: 0;
+     
+}
+
+.fundo{
+    /* background-image: cria um gradiente de cor como fundo do elemento
+       linear-gradient(45deg, black, rgb(24, 24, 205)) → gradiente diagonal de preto para azul */
+    background-image: linear-gradient(45deg, black, rgb(24, 24, 205));
+
+    /* height: define a altura do elemento
+       100vh → altura igual a 100% da tela do usuário */
+    height: 100vh;
+
+    /* color: define a cor do texto dentro do elemento */
+    color: blue;
+
+    /* font-family: define a fonte do texto
+       Arial, Helvetica, sans-serif → fontes alternativas caso a primeira não exista */
+    font-family: Arial, Helvetica, sans-serif;
+
+    /* font-size: tamanho da fonte */
+    font-size: 20px;
+
+    /* text-align: alinhamento do texto
+       center → centraliza horizontalmente */
+    text-align: center;
+}
+
+.calculadora{
+    /* position: define como o elemento será posicionado
+       absolute → posição absoluta em relação ao elemento pai ou à tela */
+    position: absolute;
+
+    /* background-color: cor de fundo do elemento
+       rgba(0,0,0,1) → preto com opacidade 1 (totalmente opaco) */
+    background-color: rgba(0,0,0,1);
+
+    /* top e left: definem a posição do elemento
+       50% → 50% do topo e da esquerda da tela */
+    top: 50%;
+    left: 50%;
+
+    /* transform: translate(-50%, -50%) → centraliza o elemento no ponto definido por top/left */
+    transform: translate(-50%, -50%);
+
+    /* border-radius: arredonda os cantos do elemento
+       15px → raio de 15 pixels */
+    border-radius: 15px;
+
+    /* padding: define o espaço interno entre o conteúdo e a borda do elemento */
+    padding: 15px;
+}
+
+.botao{
+    /* width e height: definem largura e altura do botão */
+    width: 50px;
+    height: 50px;
+
+    /* font-size: tamanho da fonte do botão */
+    font-size: 25px;
+
+    /* cursor: muda o cursor quando passa o mouse sobre o botão
+       pointer → cursor de mãozinha */
+    cursor: pointer;
+
+    /* background-color: cor de fundo do botão */
+    background-color: gray;
+
+    /* border: remove a borda padrão do botão */
+    border: none;
+
+    /* color: cor do texto dentro do botão */
+    color: black;
+
+    /* margin: espaço externo entre os botões */
+    margin: 3px;
+}
+
+.botao:hover{
+    /* Altera a cor de fundo do botão quando o mouse está sobre ele */
+    background-color: green;
+}
+
+#resultado{
+    /* width e height: definem largura e altura do campo que mostra o resultado */
+    width: 207px;
+    height: 30px;
+
+    /* background-color: cor de fundo do campo de resultado */
+    background-color: white;
+
+    /* margin: espaço externo do campo de resultado em relação a outros elementos */
+    margin: 5px;
+
+    /* font-size: tamanho do texto dentro do campo */
+    font-size: 25px;
+
+    /* color: cor do texto dentro do campo */
+    color: black;
+
+    /* text-align: alinhamento do texto
+       right → alinha o texto à direita */
+    text-align: right;
+
+    /* padding: espaço interno entre o texto e a borda do campo */
+    padding: 5px;
+}
+
+#titulo{
+    color: black;
+}
+
+#botaoConteudo{
+    width: 100px;
+    height:80px;
+}
+
+
+
+
+
